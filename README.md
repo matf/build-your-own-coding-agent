@@ -21,7 +21,9 @@ You need Node.js 22.18 or newer (it runs TypeScript directly) and an
 git clone https://github.com/matf/build-your-own-coding-agent.git
 cd build-your-own-coding-agent
 npm install
-export ANTHROPIC_API_KEY=sk-ant-...
+
+# Paste the key at the prompt. It is not shown and does not end up in your shell history.
+read -rs -p "Anthropic API key: " ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
 
 npm run step1
 npm run step2
