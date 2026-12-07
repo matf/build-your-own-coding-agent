@@ -23,7 +23,7 @@ cd build-your-own-coding-agent
 npm install
 
 # Paste the key at the prompt. It is not shown and does not end up in your shell history.
-read -rs -p "Anthropic API key: " ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
+printf "Anthropic API key: " && read -rs ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
 
 npm run step1
 npm run step2
