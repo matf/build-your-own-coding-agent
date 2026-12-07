@@ -1,0 +1,24 @@
+{
+  "name": "build-your-own-coding-agent",
+  "version": "1.0.0",
+  "description": "A coding agent in about 30 lines of TypeScript, built in three steps",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "step1": "node 1-loop.ts",
+    "step2": "node 2-file-tools.ts",
+    "step3": "node 3-bash.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
